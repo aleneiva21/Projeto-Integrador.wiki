@@ -5,7 +5,7 @@ O Projeto é cidade.info da disciplina de Análise e Projeto de Sistemas.
 | Nome         | Responsabilidade | E-mail      |  GitHub       |
 | :---         |     :---:      |          ---: |         ---: |
 | Evanildo e Kemelly  | Criar página Home e  Documento de Visão: Propósito, Escopo e Visão Geral do projeto. | git status    |   kemellyamorim           |
-| git diff     | git diff       | git diff      |              |
+| Glaucivan e Felipe Justo  | Criar telas o que comer, o que fazer e onde ficar.   | caang.2022119isinf14@aluno.ifpi.edu.br caang.2022119isinf10@aluno.ifpi.edu.br  | GlaucivanMA FelipeXPZ            |
 
 
 
