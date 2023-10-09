@@ -4,11 +4,11 @@
 Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento de Hugo Napoleão
 
 # 1.2 Escorpo
-Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento de Hugo Napoleão
+Este projeto tem como finalidade criar um site com informações sobre a cidade de Hugo Napoleão-PI
 
-A direção busca uma solução em software para substituir um sistema previamente implementado, sendo que, deve possuir como característica fundamental a confiabilidade.
+Tem como finalidade apresentar as visões turisticas da cidade de Hugo Napoleão-PI
 
-O software, a ser implementado, deve monitorar a presença e atividades escolares dos alunos mantendo os responsáveis informados.
+Apresentar Lugares Turisticos da cidade de Hugo Napoleão-PI
 
 busca uma solução em software para substituir um sistema previamente implementado, sendo que, deve possuir como característica fundamental a confiabilidade.
 
