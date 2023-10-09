@@ -3,18 +3,18 @@
 # 1.1 Propositos
 Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento de Hugo Napoleão
 
-[1.2 Escopo](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Visao#12-escopo)
-
-Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução do IFPI- campus Angical.
-
 # 1.2 Escorpo
-Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento da diretoria referente a vida acadêmica dos alunos do IFPI- campus Angical
+Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento de Hugo Napoleão
+
+A direção busca uma solução em software para substituir um sistema previamente implementado, sendo que, deve possuir como característica fundamental a confiabilidade.
+
+O software, a ser implementado, deve monitorar a presença e atividades escolares dos alunos mantendo os responsáveis informados.
 
 busca uma solução em software para substituir um sistema previamente implementado, sendo que, deve possuir como característica fundamental a confiabilidade.
 
 O software, a ser implementado, deve monitorar a presença e atividades escolares dos alunos mantendo os responsáveis informados.
 
-# visões gerais
+# 1.3 visões gerais
 
 | Visões  |
 | --------------|
