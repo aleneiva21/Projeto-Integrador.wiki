@@ -15,32 +15,6 @@ busca uma solução em software para substituir um sistema previamente implement
 O software, a ser implementado, deve monitorar a presença e atividades escolares dos alunos mantendo os responsáveis informados.
 
 # 1.3 visões gerais
+Este documento descreve os detalhes sobre as características de Hugo Napoleão a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
 
-| Visões  |
-| --------------|
-| Caio pega chaves todos os dias |
-| não tem autorização para pegar de outros laboratório |
-| Necessidade de autorização para pegar a chave |
-| So pode ficar em um laboratório |
-| cada professor ter seu proprio monitor |
-| Professores e alunos levando a chave para casa |
-| responsabilização dos monitores |
-| sistemas para auxiliar nas entregas de chaves para alunos com autorização do professor |
-
-
-# Instrução
-
-| Problemas | 
-| --------- |
-| Não tem sistemas para auxiliar nas entregas de chaves para alunos com autorização do professor |
-| Professores e alunos levando a chave para casa |
-| perda de chave |
-| É obrigado arrebentar a porta para dar aula quando perde a chave |
-| capaz de perder as 2 chaves a reserva e a principal |
-| -Se acontecer do pessoal da limpeza entrar em uma sala e tiver alguma coisa faltando ou quebrado não vai saber quem foi, pois tem outros servidores que tem uma copía da chave |
-
-# EQUIPE
-| nome | Responsabilibidade |     E- mail | 
-| :---         |     :---:      |          ---: |
-| Kemelly    | listar visões gerais (escopo)     | caang.2022119isinf26@aluno.ifpi.edu.br   | 
-| Evanildo   | Listar problemas/ soluções  | caang.2022119isinf09@aluno.ifpi.edu.br     | 
+ 
