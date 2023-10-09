@@ -1,6 +1,9 @@
 # 1. Introdução 
 
-# Propositos
+# 1.1 Propositos
+Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento de Hugo Napoleão
+
+[1.2 Escopo](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Visao#12-escopo)
 
 Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução do IFPI- campus Angical.
 
