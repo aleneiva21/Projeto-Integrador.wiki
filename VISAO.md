@@ -1,4 +1,3 @@
-# monitoria Visão
 Introdução
 
 # Propositos
