@@ -6,7 +6,7 @@ Este documento tem como objetivo definir e organizar as características sobre o
 # 1.2 Escorpo
 Este projeto tem como finalidade criar um site com informações sobre a cidade de Hugo Napoleão-PI
 
-Tem como finalidade apresentar as visões turisticas da cidade de Hugo Napoleão-PI
+Tem como finalidade apresentar as visões turisticas da cidade de Hugo Napoleão-PI 
 
 Apresentar Lugares Turisticos da cidade de Hugo Napoleão-PI
 
