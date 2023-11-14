@@ -12,6 +12,5 @@ Apresentar Lugares Turisticos da cidade de Hugo Napoleão-PI
 
 
 # 1.3 visões gerais
-Este documento descreve os detalhes e as características da cidade de Hugo Napoleão-PI a ser desenvolvido, especificando os Pontos Turisticos e mostrando oque estimulou a criação deste site. O documento é dividido da seguinte maneira: inicialmente as visões e os pontos turisticos o desenvolvimento do site, em seguida as partes interessadas, e por fim todos os recursos em gerais. 
-
+Este documento descreve os detalhes e as características da cidade de Hugo Napoleão-PI a ser desenvolvido, especificando os Pontos Turisticos e mostrando oque estimulou a criação deste site. O documento é dividido da seguinte maneira: inicialmente as visões e os pontos turisticos o desenvolvimento do site, em seguida as partes interessadas, e por fim todos os recursos em gerais.  
  
